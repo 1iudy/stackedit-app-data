@@ -1,5 +1,6 @@
 **1. 团簇展开方法结合主动学习**
-xia
+
+相关文献
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNTU3OTAxMzddfQ==
+eyJoaXN0b3J5IjpbLTE3Mjc2NTE4MTddfQ==
 -->
