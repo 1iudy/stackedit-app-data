@@ -80,7 +80,7 @@ Chen 等把 Al 含量与给定成分下的化学有序程度分开考察。作�
 Acta Metallurgica Sinica (English Letters) 37, 1480–1490 · DOI [10.1007/s40195-024-01716-x](https://doi.org/10.1007/s40195-024-01716-x)  
 Zotero **未检出** · 期刊表 1、表 3、图 7 · [核对来源](https://www.met-adv.cn/EN/10.1007/s40195-024-01716-x)
 
-Yan 等结合实验与 DFT，在名义等原子比合金中用同一组 128 个原子比较 SQS 和 MC 构型。计算胞实际为 Al26Nb26Ti26V26Zr24，另用 Al16Nb32Ti32V32Zr16 表示低 Al、低 Zr 合金。作者同时给出第一近邻对关联和弹性常数，使局域排布对刚度的影响可以在固定成分下检验。
+Yan 等结合实验与 DFT，在等原子比合金中用同一组 128 个原子比较 SQS 和 MC 构型。计算胞实际为 Al26Nb26Ti26V26Zr24，另用 Al16Nb32Ti32V32Zr16 表示低 Al、低 Zr 合金。作者同时给出第一近邻对关联和弹性常数，使局域排布对刚度的影响可以在固定成分下检验。
 
 对于前一计算胞，SQS 至 MC 构型的形成能由每原子 -0.04 降至 -0.10 eV，杨氏模量由 85.5 升至 99.9 GPa，剪切模量由 30.9 升至 36.6 GPa。两构型的表列晶格常数均为 0.326 nm。只核验晶格常数会漏掉显著的化学环境效应，这组数据适合作为势函数的成对测试。
 
@@ -419,5 +419,6 @@ Zotero 条目 D8TP3PT4 标年 2026，作者字段为空，DOI 和网址均为斜
 
 已排除题名混淆。库内 WUD9IVWU 为 2017 年 Zr 梯度实验论文（10.1016/j.msea.2017.08.019），与第 04、06 篇均不同。BUP7HZ3R 为 2023 年 Al、Zr 含量实验研究，与第 02 篇不同。RIS 只收录未检出的 18 篇书目，不含附件。
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNzUzMTA0NDQsMTM3ODAyOTQzMV19
+eyJoaXN0b3J5IjpbLTMxOTcxOTAzMiw3NTMxMDQ0NCwxMzc4MD
+I5NDMxXX0=
 -->
