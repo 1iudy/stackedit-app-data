@@ -2609,6 +2609,6 @@ project/
 
 **报告前：**实际平衡期已丢弃；轨迹长度足以得到可信统计；有限尺寸和模型敏感性已检查；自由能参考一致；软件与方法引用完整；教学参数未误写成真实材料结果。
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNjcyNjgzMDM5LC01OTMyMjc4MjUsNTQ1MD
-EzOTI1XX0=
+eyJoaXN0b3J5IjpbLTQzNjgzOTM3Nyw2NzI2ODMwMzksLTU5Mz
+IyNzgyNSw1NDUwMTM5MjVdfQ==
 -->
